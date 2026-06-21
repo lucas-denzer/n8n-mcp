@@ -251,7 +251,7 @@ The `addConnection` operation requires **four separate string parameters**. Comm
 }
 ```
 
-**Reference**: [GitHub Issue #327](https://github.com/czlonkowski/n8n-mcp/issues/327)
+**Reference**: [GitHub Issue #327](https://github.com/lucasdenzer/n8n-mcp/issues/327)
 
 ### ⚠️ CRITICAL: IF Node Multi-Output Routing
 
